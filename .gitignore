@@ -1,0 +1,12 @@
+.vs/
+x64/
+Debug/
+Release/
+*.obj
+*.ilk
+*.pdb
+*.log
+*.exe
+*.user
+*.suo
+trace_pid*.csv
